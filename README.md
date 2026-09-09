@@ -28,7 +28,7 @@
 
 ### 💫 About Me
 
-- 💻 **Software Developer** with a focus on problem-solving and clean code.
+- 💻 **Software Developer** with a focus on problem-solving, clean code, and algorithms.
 - 🤖 **Machine Learning Enthusiast** exploring predictive modeling and AI applications.
 - 🌱 Currently mastering **Full Stack Web Development**.
 - 🚀 Passionate about building impactful software, web platforms, and intelligent systems.
@@ -37,11 +37,13 @@
 
 ### 🛠️ Tech Stack & Tools
 
-#### 🐍 Programming & Data Science
+#### 🐍 Programming & Core CS
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 #### 🌐 Web & Frontend Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -51,8 +53,6 @@
 #### 🤖 Machine Learning & AI
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ---
 
@@ -90,24 +90,31 @@
     <td width="50%" valign="top" colspan="2">
       <h3 align="center">📚 Library Management System</h3>
       <p>A comprehensive system for managing book inventories, member borrowing activity, fine tracking, and catalog records.</p>
-      <p><b>Tech Stack:</b> Java / Python, SQL Database</p>
+      <p><b>Tech Stack:</b> Java / JavaScript, SQL Database</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📊 GitHub Statistics
+### 📊 GitHub Activity & Contribution Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
+  <!-- Contribution Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gnaneshwar8143&theme=tokyo-night&hide_border=true" alt="Gnaneshwar's Contribution Graph" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gnaneshwar8143&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnaneshwar8143&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gnaneshwar8143&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
