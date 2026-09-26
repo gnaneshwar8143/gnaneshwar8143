@@ -97,27 +97,7 @@
 
 ---
 
-### 📊 GitHub Activity & Contribution Stats
 
-<div align="center">
-  <!-- Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gnaneshwar8143&theme=tokyo-night&hide_border=true" alt="Gnaneshwar's Contribution Graph" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gnaneshwar8143&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnaneshwar8143&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gnaneshwar8143&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
 
 ### 📬 Connect With Me
 
